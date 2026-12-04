@@ -63,4 +63,4 @@ USER node
 #   docker run -e EMAIL_MCP_HTTP_TOKEN=… -p 8080:8080 codefuturist/email-mcp \
 #     http --host 0.0.0.0 --port 8080
 ENTRYPOINT ["node", "dist/main.js"]
-CMD ["stdio"]
+CMD ["http"]
