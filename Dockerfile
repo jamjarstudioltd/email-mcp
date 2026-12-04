@@ -45,8 +45,6 @@ RUN mkdir -p /home/node/.config/email-mcp \
       /data/attachments \
     && chown -R node:node /home/node/.config /home/node/.local /home/node/.cache /data/attachments
 
-VOLUME ["/home/node/.local/state/email-mcp", "/home/node/.cache/email-mcp", "/data/attachments"]
-
 ENV NODE_ENV=production
 # /data/attachments exists as a ready-made mount point for download_attachment's
 # saveToDownloadDir, but the feature stays off by default (matching the bare
